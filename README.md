@@ -72,30 +72,94 @@ Bytebase is a database DevOps and CI/CD platform - the GitOps-style control plan
 
 Everything profiled for Bytebase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bytebase/](https://apis.io/providers/bytebase/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (33)
 
-- [Bytebase Auth API](https://apis.io/apis/bytebase/bytebase-auth-api/) — The Auth API from Bytebase — 1 operation(s) for auth.
-- [Bytebase Databases API](https://apis.io/apis/bytebase/bytebase-databases-api/) — The Databases API from Bytebase — 2 operation(s) for databases.
-- [Bytebase Groups API](https://apis.io/apis/bytebase/bytebase-groups-api/) — The Groups API from Bytebase — 1 operation(s) for groups.
-- [Bytebase Instances API](https://apis.io/apis/bytebase/bytebase-instances-api/) — The Instances API from Bytebase — 2 operation(s) for instances.
-- [Bytebase Issues API](https://apis.io/apis/bytebase/bytebase-issues-api/) — The Issues API from Bytebase — 3 operation(s) for issues.
-- [Bytebase Plans API](https://apis.io/apis/bytebase/bytebase-plans-api/) — The Plans API from Bytebase — 1 operation(s) for plans.
-- [Bytebase Projects API](https://apis.io/apis/bytebase/bytebase-projects-api/) — The Projects API from Bytebase — 2 operation(s) for projects.
-- [Bytebase Roles API](https://apis.io/apis/bytebase/bytebase-roles-api/) — The Roles API from Bytebase — 1 operation(s) for roles.
-- [Bytebase Rollouts API](https://apis.io/apis/bytebase/bytebase-rollouts-api/) — The Rollouts API from Bytebase — 2 operation(s) for rollouts.
-- [Bytebase Sheets API](https://apis.io/apis/bytebase/bytebase-sheets-api/) — The Sheets API from Bytebase — 1 operation(s) for sheets.
-- [Bytebase Users API](https://apis.io/apis/bytebase/bytebase-users-api/) — The Users API from Bytebase — 1 operation(s) for users.
-- [Bytebase Webhooks API](https://apis.io/apis/bytebase/bytebase-webhooks-api/) — The Webhooks API from Bytebase — 1 operation(s) for webhooks.
+- [Bytebase Access Grant Service API](https://apis.io/apis/bytebase/bytebase-accessgrantservice-api/) — AccessGrantService manages temporary access grants within projects.
+- [Bytebase Actuator Service API](https://apis.io/apis/bytebase/bytebase-actuatorservice-api/) — ActuatorService manages system health and operational information.
+- [Bytebase AI Service API](https://apis.io/apis/bytebase/bytebase-aiservice-api/) — AIService provides AI chat capabilities for the page agent.
+- [Bytebase Audit Log Service API](https://apis.io/apis/bytebase/bytebase-auditlogservice-api/) — AuditLogService manages audit logs for system activities and API calls.
+- [Bytebase Cel Service API](https://apis.io/apis/bytebase/bytebase-celservice-api/) — CelService manages CEL (Common Expression Language) parsing and formatting operations.
+- [Bytebase Changelog Service API](https://apis.io/apis/bytebase/bytebase-changelogservice-api/) — ChangelogService manages database migration history.
+- [Bytebase Database Catalog Service API](https://apis.io/apis/bytebase/bytebase-databasecatalogservice-api/) — DatabaseCatalogService manages database schema metadata and classification.
+- [Bytebase Database Group Service API](https://apis.io/apis/bytebase/bytebase-databasegroupservice-api/) — DatabaseGroupService manages database groups for organizing databases by criteria.
+- [Bytebase Database Service API](https://apis.io/apis/bytebase/bytebase-databaseservice-api/) — DatabaseService manages databases and their schemas.
+- [Bytebase Group Service API](https://apis.io/apis/bytebase/bytebase-groupservice-api/) — GroupService manages user groups for organizing users and permissions.
+- [Bytebase Identity Provider Service API](https://apis.io/apis/bytebase/bytebase-identityproviderservice-api/) — IdentityProviderService manages external identity providers for SSO authentication.
+- [Bytebase Instance Role Service API](https://apis.io/apis/bytebase/bytebase-instanceroleservice-api/) — InstanceRoleService manages database roles within instances.
+- [Bytebase Instance Service API](https://apis.io/apis/bytebase/bytebase-instanceservice-api/) — InstanceService manages database instances and their connections.
+- [Bytebase Issue Service API](https://apis.io/apis/bytebase/bytebase-issueservice-api/) — IssueService manages issues for tracking database changes and tasks.
+- [Bytebase Org Policy Service API](https://apis.io/apis/bytebase/bytebase-orgpolicyservice-api/) — OrgPolicyService manages organizational policies at various resource levels.
+- [Bytebase Plan Service API](https://apis.io/apis/bytebase/bytebase-planservice-api/) — PlanService manages deployment plans for database changes.
+- [Bytebase Project Service API](https://apis.io/apis/bytebase/bytebase-projectservice-api/) — ProjectService manages projects that group databases and changes.
+- [Bytebase Query History Service API](https://apis.io/apis/bytebase/bytebase-queryhistoryservice-api/) — QueryHistoryService manages query history records of SQL Editor queries and exports.
+- [Bytebase Release Service API](https://apis.io/apis/bytebase/bytebase-releaseservice-api/) — ReleaseService manages releases for coordinating deployments.
+- [Bytebase Review Config Service API](https://apis.io/apis/bytebase/bytebase-reviewconfigservice-api/) — ReviewConfigService manages approval flow configurations.
+- [Bytebase Revision Service API](https://apis.io/apis/bytebase/bytebase-revisionservice-api/) — RevisionService manages schema revision history.
+- [Bytebase Role Service API](https://apis.io/apis/bytebase/bytebase-roleservice-api/) — RoleService manages workspace roles and permissions.
+- [Bytebase Rollout Service API](https://apis.io/apis/bytebase/bytebase-rolloutservice-api/) — RolloutService manages the execution of deployment plans.
+- [Bytebase Saved Query Service API](https://apis.io/apis/bytebase/bytebase-savedqueryservice-api/) — SavedQueryService manages saved queries in the SQL Editor. A saved query is private to its creator until shared. Permissions come from three places: - The…
+- [Bytebase Service Account Service API](https://apis.io/apis/bytebase/bytebase-serviceaccountservice-api/) — ServiceAccountService manages service accounts for API integrations.
+- [Bytebase Setting Service API](https://apis.io/apis/bytebase/bytebase-settingservice-api/) — SettingService manages workspace-level settings and configurations.
+- [Bytebase Sheet Service API](https://apis.io/apis/bytebase/bytebase-sheetservice-api/) — SheetService manages SQL scripts and saved queries.
+- [Bytebase SQL Service API](https://apis.io/apis/bytebase/bytebase-sqlservice-api/) — SQLService executes SQL queries and manages query operations.
+- [Bytebase Subscription Service API](https://apis.io/apis/bytebase/bytebase-subscriptionservice-api/) — SubscriptionService manages enterprise subscriptions and licensing.
+- [Bytebase User Service API](https://apis.io/apis/bytebase/bytebase-userservice-api/) — UserService manages user accounts and authentication.
+- [Bytebase Workload Identity Service API](https://apis.io/apis/bytebase/bytebase-workloadidentityservice-api/) — WorkloadIdentityService manages workload identities for external CI/CD integrations.
+- [Bytebase Workspace Service API](https://apis.io/apis/bytebase/bytebase-workspaceservice-api/) — WorkspaceService manages workspace-level operations and profile.
+- [Bytebase Auth Service API](https://apis.io/apis/bytebase/bytebase-auth-service-api/) — AuthService handles user authentication operations.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bytebase Webhooks](https://apis.io/asyncapis/bytebase/bytebase-webhooks/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Bytebase Agentic Access](https://apis.io/agentic-access/bytebase/bytebase-agentic-access/)
+
+#### JSON Schema (118)
+
+The data models the API reads and writes.
+
+- [AccessGrant](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-access-grant/)
+- [ActuatorInfo](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-actuator-info/)
+- [AIChatRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-aichat-request/)
+- [AIChatResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-aichat-response/)
+- [BatchCreateRevisionsResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-create-revisions-response/)
+- [BatchCreateSheetsResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-create-sheets-response/)
+- [BatchDeleteProjectsRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-delete-projects-request/)
+- [BatchDeparseRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-deparse-request/)
+- [BatchDeparseResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-deparse-response/)
+- [BatchGetDatabasesResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-get-databases-response/)
+- [BatchGetGroupsResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-get-groups-response/)
+- [BatchGetUsersResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-get-users-response/)
+- [BatchParseRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-parse-request/)
+- [BatchParseResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-parse-response/)
+- [BatchSyncInstancesRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-sync-instances-request/)
+- [BatchUpdateInstancesRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-update-instances-request/)
+- [CancelPlanCheckRunResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-cancel-plan-check-run-response/)
+- [CancelPurchaseRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-cancel-purchase-request/)
+- [Changelog](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-changelog/)
+- [CheckReleaseResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-check-release-response/)
+- [CreatePurchaseRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-create-purchase-request/)
+- [CreateRevisionRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-create-revision-request/)
+- [CreateSheetRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-create-sheet-request/)
+- [CredentialProof](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-credential-proof/)
+- [DataSource](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-data-source/)
+- …and 93 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bytebase Context](https://apis.io/jsonld/bytebase/bytebase-context/)
 
 #### Collections (13)
 
@@ -114,6 +178,12 @@ Postman and Open Collection request collections.
 - [Bytebase Auth Sheets API](https://apis.io/collections/bytebase/open-bytebase-sheets-api/)
 - [Bytebase Auth Users API](https://apis.io/collections/bytebase/open-bytebase-users-api/)
 - [Bytebase Auth Webhooks API](https://apis.io/collections/bytebase/open-bytebase-webhooks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bytebase API Rules](https://apis.io/rules/bytebase/bytebase-rules/)
 
 #### Security (3)
 
@@ -146,48 +216,62 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.bytebase.com)
-- [Documentation](https://docs.bytebase.com/integrations/api/overview)
+- [Getting started](https://docs.bytebase.com/get-started/self-host/production-setup)
+- [API reference](https://api.bytebase.com)
+- [Pricing](https://www.bytebase.com/pricing/)
+- [Changelog](https://docs.bytebase.com/changelog/bytebase-3-25-1)
 - [Blog](https://www.bytebase.com/blog/)
+- [Security](https://www.bytebase.com/security/)
+- [Compliance](https://www.bytebase.com/security/)
+- [Terms of service](https://www.bytebase.com/legal/terms/)
+- [Privacy policy](https://www.bytebase.com/privacy/)
 - [GitHub](https://github.com/bytebase)
 
 ## API Evangelist rating
 
-**Kin Score 26.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 43.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 51.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 22.6 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 23.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bytebase/](https://apis.io/providers/bytebase/).
 
