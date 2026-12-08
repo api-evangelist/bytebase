@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bytebase is a database DevOps and CI/CD platform - the GitOps-style control plane for schema change, migration, and access management across MySQL, PostgreSQL, and many other engines. Every action in the web console is backed by a documented API exposed as both Connect/gRPC and RESTful HTTP (gRPC transcoding), authenticated with a service-account Bearer token. Bytebase ships as free, self-hostable open source (OSS) with paid Pro and Enterprise tiers.
+Bytebase is a production database governance platform that enables teams to manage schema migrations, change reviews, data fixes, and query access across a wide range of database engines including PostgreSQL, MySQL, SQL Server, Oracle, and over twenty others. It provides a GitOps‑style control plane with both Connect/gRPC and RESTful HTTP (via gRPC transcoding) APIs, secured by service‑account bearer tokens. Bytebase is offered as a self‑hosted open‑source solution with optional paid Pro and Enterprise tiers for additional features and support, helping organizations enforce best practices and compliance in their database lifecycle.
 
 **Areas:** Database · DevOps · Schema Migration · CI/CD · DevSecOps · Developer Tools
 
@@ -124,7 +124,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bytebase Agentic Access](https://apis.io/agentic-access/bytebase/bytebase-agentic-access/)
 
-#### JSON Schema (118)
+#### JSON Schema (123)
 
 The data models the API reads and writes.
 
@@ -132,6 +132,7 @@ The data models the API reads and writes.
 - [ActuatorInfo](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-actuator-info/)
 - [AIChatRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-aichat-request/)
 - [AIChatResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-aichat-response/)
+- [AuthenticationInfo](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-authentication-info/)
 - [BatchCreateRevisionsResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-create-revisions-response/)
 - [BatchCreateSheetsResponse](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-create-sheets-response/)
 - [BatchDeleteProjectsRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-batch-delete-projects-request/)
@@ -152,8 +153,7 @@ The data models the API reads and writes.
 - [CreateRevisionRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-create-revision-request/)
 - [CreateSheetRequest](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-create-sheet-request/)
 - [CredentialProof](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-credential-proof/)
-- [DataSource](https://apis.io/schemas/bytebase/bytebase-bytebase-v1-data-source/)
-- …and 93 more published on APIs.io
+- …and 98 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -216,6 +216,7 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.bytebase.com)
+- [Documentation](https://docs.bytebase.com/)
 - [Getting started](https://docs.bytebase.com/get-started/self-host/production-setup)
 - [API reference](https://api.bytebase.com)
 - [Pricing](https://www.bytebase.com/pricing/)
